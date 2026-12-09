@@ -1,5 +1,5 @@
 
-![Rustrak: observability you run yourself](./assets/hero.webp)
+![Rustrak: observability you run yourself](./assets/hero-v2.webp)
 
 We build **Rustrak**: self-hosted error tracking that speaks the Sentry
 protocol. Everything we publish is GPL-3.0 and developed in the open.
